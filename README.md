@@ -36,6 +36,7 @@
 
 ### Backend & Database
 
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Jakarta EE](https://img.shields.io/badge/Jakarta_EE-ED8B00?style=for-the-badge&logo=eclipseide&logoColor=white)
 ![JSP & Servlet](https://img.shields.io/badge/JSP_%26_Servlet-007396?style=for-the-badge&logo=java&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
@@ -60,19 +61,18 @@
 
 ---
 
+## 📜 Certifications
+
+<!-- Add more certificates below using the same table row format -->
+
+| Certificate | Issuer | Issued | Credential |
+| :--- | :--- | :---: | :---: |
+| **Generative AI and Copilot Foundations** | Coursera · Microsoft | Nov 2026 | [![Verify](https://img.shields.io/badge/Verify-Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/verify/EJ6AAHCHYST1) |
+| **Object Oriented Programming in Java** *(Specialization)* | Coursera · Duke University & UC San Diego | Mar 2026 | [![Verify](https://img.shields.io/badge/Verify-Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white)](https://www.coursera.org/account/accomplishments/specialization/BGA1004NIUKJ) |
+
+---
+
 ## 📊 GitHub Statistics
-
-<div align="center">
-
-  <img height="185" src="https://github-readme-stats.vercel.app/api?username=NgaiLong49423&show_icons=true&theme=tokyonight&hide_border=true" alt="Ngo Gia Long's GitHub statistics" />
-
-  <img
-    height="185"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=NgaiLong49423&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-    alt="Most used languages"
-  />
-
-</div>
 
 <div align="center">
   <img
